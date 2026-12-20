@@ -28,12 +28,9 @@ class Config:
     FRONTEND_ORIGIN = os.getenv("FRONTEND_ORIGIN", "http://localhost:5173")
 
     # MySQL database settings
-    DB_HOST = os.getenv("DB_HOST", "127.0.0.1")
     DB_PORT = int(os.getenv("DB_PORT", "3306"))
     DB_USER = os.getenv("DB_USER", "root")
     DB_HOST = os.getenv("DB_HOST", "127.0.0.1").strip()
-    DB_PORT = int(os.getenv("DB_PORT", "3306").strip())
-    DB_USER = os.getenv("DB_USER", "root").strip()
     DB_PASSWORD = os.getenv("DB_PASSWORD", "")
     DB_NAME = os.getenv("DB_NAME", "rural_health_db")
     DB_NAME = os.getenv("DB_NAME", "rural_health_db").strip()

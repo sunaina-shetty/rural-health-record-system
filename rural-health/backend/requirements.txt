@@ -1,0 +1,8 @@
+Flask==3.0.0
+Flask-Cors==4.0.0
+mysql-connector-python==9.1.0
+Werkzeug==3.0.1
+pytesseract==0.3.13
+Pillow==11.3.0
+python-dotenv==1.0.0
+

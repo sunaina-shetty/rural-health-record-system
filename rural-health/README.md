@@ -1,4 +1,3 @@
-
 Unified Rural Health Record Management System (DBMS Project)
 
 A full-stack, MySQL-backed Electronic Health Record (EHR) platform designed for rural clinics (PHC, CHC, District Hospitals, and Sub-Centers). Built with React (Vite) + plain CSS + JavaScript, Python Flask, MySQL 8.0 (mysql-connector-python), and Tesseract OCR.
